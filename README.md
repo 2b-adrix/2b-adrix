@@ -82,7 +82,6 @@ object Adrix : Engineer(
 | `Nov 22` | 🔀 | Opened PR [#1](https://github.com/2b-adrix/register/pull/1) in [2b-adrix/register](https://github.com/2b-adrix/register) |
 | `Nov 07` | ⬆️ | Pushed to `master` in [2b-adrix/Phantom-Lens](https://github.com/2b-adrix/Phantom-Lens) |
 | `Nov 07` | 🔀 | Opened PR [#1](https://github.com/2b-adrix/Phantom-Lens/pull/1) in [2b-adrix/Phantom-Lens](https://github.com/2b-adrix/Phantom-Lens) |
-| `Nov 05` | ⬆️ | Pushed to `main` in [2b-adrix/arogyagrid-backend](https://github.com/2b-adrix/arogyagrid-backend) |
 <!--END_SECTION:activity-->
 
 ## `07` · Contribution Matrix
