@@ -80,7 +80,6 @@ object Adrix : Engineer(
 | `Nov 22` | ⬆️ | Pushed to `main` in [2b-adrix/register](https://github.com/2b-adrix/register) |
 | `Nov 22` | 🔀 | Opened PR [#62420](https://github.com/is-a-dev/register/pull/62420) in [is-a-dev/register](https://github.com/is-a-dev/register) |
 | `Nov 22` | 🔀 | Opened PR [#1](https://github.com/2b-adrix/register/pull/1) in [2b-adrix/register](https://github.com/2b-adrix/register) |
-| `Nov 07` | ⬆️ | Pushed to `master` in [2b-adrix/Phantom-Lens](https://github.com/2b-adrix/Phantom-Lens) |
 <!--END_SECTION:activity-->
 
 ## `07` · Contribution Matrix
