@@ -79,7 +79,6 @@ object Adrix : Engineer(
 | `Dec 10` | ⬆️ | Pushed to `main` in [2b-adrix/THE-ORACLES-PLATE](https://github.com/2b-adrix/THE-ORACLES-PLATE) |
 | `Dec 10` | 🔀 | Opened PR [#4](https://github.com/2b-adrix/THE-ORACLES-PLATE/pull/4) in [2b-adrix/THE-ORACLES-PLATE](https://github.com/2b-adrix/THE-ORACLES-PLATE) |
 | `Dec 09` | ⬆️ | Pushed to `main` in [2b-adrix/ORACLE-S-PLATE_BACKEND](https://github.com/2b-adrix/ORACLE-S-PLATE_BACKEND) |
-| `Nov 27` | ⬆️ | Pushed to `main` in [2b-adrix/Arogyagrid](https://github.com/2b-adrix/Arogyagrid) |
 <!--END_SECTION:activity-->
 
 ## `07` · Contribution Matrix
